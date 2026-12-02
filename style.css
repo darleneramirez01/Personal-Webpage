@@ -1,11 +1,11 @@
 body {
-    font-family: 'Quicksand', cursive;
+    font-family: 'Quicksand', sans-serif;
     max-width: 800px;
     margin: 40px auto;
     padding: 0 20px;
     line-height: 1.6;
     color: #222;
-    background-color: white
+    background-color: white;
 }
 
 /* Portrait photo sizing */
@@ -14,7 +14,7 @@ img {
     height: 180px;
     object-fit: cover;
     border-radius: 8px;
-    border: 3px solid lightpink /*light pink border frame*/
+    border: 3px solid lightpink;
     display: block;
     margin-bottom: 15px;
 }
@@ -26,8 +26,8 @@ h1 {
 }
 
 h2 {
-    color: palevioletred; /* Rich berry-pink section titles */
-    border-bottom: 2px solid pink; /* Pink underline */
+    color: palevioletred; 
+    border-bottom: 2px solid pink; 
     padding-bottom: 5px;
     margin-top: 28px;
 }
@@ -37,11 +37,11 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
-    background-color: white
+    background-color: white;
 }
 
 th, td {
-    border: 1px solid lightpink; /* Pink table borders */
+    border: 1px solid lightpink; 
     padding: 10px 12px;
     text-align: left;
 }
