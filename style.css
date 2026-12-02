@@ -1,12 +1,12 @@
 /* Page layout and typography */
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Quicksand', cursive;
     max-width: 800px;
     margin: 40px auto;
     padding: 0 20px;
     line-height: 1.6;
     color: #222;
-    background-color: #fff5f7; /* Very soft blush pink page background */
+    background-color: mistyrose
 }
 
 /* Portrait photo sizing */
@@ -15,20 +15,20 @@ img {
     height: 180px;
     object-fit: cover;
     border-radius: 8px;
-    border: 3px solid #f4a6b8; /* Soft pink frame around your photo */
+    border: 3px solid lightpink /*light pink border frame*/
     display: block;
     margin-bottom: 15px;
 }
 
 /* Headings */
 h1 {
-    color: #b03060; /* Deep rose pink for your name */
+    color: deeppink; /* Deep rose pink for your name */
     margin-bottom: 10px;
 }
 
 h2 {
-    color: #8b2252; /* Rich berry-pink section titles */
-    border-bottom: 2px solid #f4a6b8; /* Pink underline */
+    color: palevioletred; /* Rich berry-pink section titles */
+    border-bottom: 2px solid pink; /* Pink underline */
     padding-bottom: 5px;
     margin-top: 28px;
 }
@@ -38,17 +38,17 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
-    background-color: #ffe4e9; /* Soft pastel pink table rows */
+    background-color: #lightpink; /* Soft pastel pink table rows */
 }
 
 th, td {
-    border: 1px solid #f4a6b8; /* Pink table borders */
+    border: 1px solid lightpink; /* Pink table borders */
     padding: 10px 12px;
     text-align: left;
 }
 
 th {
-    background-color: #f8c8d4; /* Medium pink header row */
+    background-color: mediumvioletred; /* Medium pink header row */
     color: #222;
     font-weight: bold;
 }
