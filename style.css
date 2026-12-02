@@ -22,7 +22,7 @@ img {
 
 /* Headings */
 h1 {
-    color: deeppink; /* Deep rose pink for your name */
+    color: black;
     margin-bottom: 10px;
 }
 
@@ -38,7 +38,7 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
-    background-color: #lightpink; /* Soft pastel pink table rows */
+    background-color: white
 }
 
 th, td {
@@ -48,7 +48,7 @@ th, td {
 }
 
 th {
-    background-color: mediumvioletred; /* Medium pink header row */
+    background-color: white;
     color: #222;
     font-weight: bold;
 }
